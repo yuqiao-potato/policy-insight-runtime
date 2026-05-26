@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.pytest_cache/
+.run/
+runtime.db
+celerybeat-schedule*

@@ -1,0 +1,22 @@
+{
+  "package_version": "2026-05-22",
+  "exported_at": "2026-05-22T09:26:17+0800",
+  "git_commit": "d17abe27bc23ad300c8369f148473e2e62a9760b",
+  "expected_alembic_revision": "20260522_01_notification_schema_bridge",
+  "dump_file": "runtime-prod-init.dump",
+  "source_database": "policy_insight@localhost:5432/policy_insight",
+  "include": {
+    "schemas": [
+      "policy_insight",
+      "policy_runtime"
+    ],
+    "tables": [
+      "public.alembic_version"
+    ]
+  },
+  "exclude": {
+    "tables": [
+      "policy_runtime.runtime_dispatch_leases"
+    ]
+  }
+}

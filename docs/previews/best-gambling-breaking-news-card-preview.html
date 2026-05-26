@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>博彩突发通知卡样式预览</title>
+    <style>
+      :root {
+        --bg: #f5efe5;
+        --paper: #fffdf8;
+        --paper-strong: #fffaf0;
+        --ink: #1d2430;
+        --muted: #667085;
+        --line: rgba(29, 36, 48, 0.12);
+        --red: #b53f3f;
+        --red-strong: #8d2727;
+        --red-soft: rgba(181, 63, 63, 0.12);
+        --amber: #c67c1a;
+        --amber-soft: rgba(198, 124, 26, 0.12);
+        --blue: #1f6feb;
+        --blue-strong: #0b4fa8;
+        --blue-soft: rgba(31, 111, 235, 0.12);
+        --green: #1f8f67;
+        --green-soft: rgba(31, 143, 103, 0.12);
+        --slate: #3b4658;
+        --shadow: 0 28px 70px rgba(31, 36, 44, 0.12);
+        --radius-xl: 28px;
+        --radius-lg: 20px;
+        --radius-md: 14px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(181, 63, 63, 0.12), transparent 26%),
+          radial-gradient(circle at top right, rgba(31, 111, 235, 0.12), transparent 24%),
+          linear-gradient(180deg, #faf6ee 0%, var(--bg) 100%);
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .shell {
+        max-width: 1380px;
+        margin: 0 auto;
+        padding: 46px 28px 72px;
+      }
+
+      .hero {
+        display: grid;
+        gap: 18px;
+        margin-bottom: 34px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        width: fit-content;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(29, 36, 48, 0.06);
+        color: var(--muted);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(32px, 5vw, 56px);
+        line-height: 1.03;
+        letter-spacing: -0.05em;
+      }
+
+      .hero p {
+        margin: 0;
+        max-width: 920px;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.72;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 18px;
+        margin-top: 4px;
+      }
+
+      .principle-box {
+        display: grid;
+        gap: 10px;
+        padding: 18px 18px 16px;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.6);
+        backdrop-filter: blur(6px);
+      }
+
+      .principle-title {
+        display: inline-flex;
+        width: fit-content;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: rgba(29, 36, 48, 0.06);
+        color: var(--ink);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .principle-box ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--muted);
+        line-height: 1.68;
+      }
+
+      .compare {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+        align-items: start;
+      }
+
+      .panel {
+        display: grid;
+        gap: 14px;
+      }
+
+      .panel-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .panel-title {
+        margin: 0;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .panel-note {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .card {
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-xl);
+        background: var(--paper);
+        box-shadow: var(--shadow);
+      }
+
+      .card-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 18px 20px;
+        color: white;
+      }
+
+      .card-header.alert {
+        background:
+          linear-gradient(135deg, rgba(181, 63, 63, 0.98) 0%, rgba(141, 39, 39, 0.98) 55%, rgba(104, 20, 20, 0.98) 100%);
+      }
+
+      .card-header.dm {
+        background:
+          linear-gradient(135deg, rgba(31, 111, 235, 0.98) 0%, rgba(11, 79, 168, 0.97) 60%, rgba(34, 46, 84, 0.98) 100%);
+      }
+
+      .title-block {
+        display: grid;
+        gap: 6px;
+      }
+
+      .title {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+      }
+
+      .subtitle {
+        font-size: 13px;
+        opacity: 0.88;
+      }
+
+      .status-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+
+      .status-pill.alert {
+        background: rgba(255, 255, 255, 0.16);
+      }
+
+      .status-pill.dm {
+        background: rgba(255, 255, 255, 0.18);
+      }
+
+      .card-body {
+        padding: 20px;
+        display: grid;
+        gap: 14px;
+      }
+
+      .section {
+        padding: 16px 16px 15px;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--line);
+        background: white;
+      }
+
+      .section.accent-red {
+        background:
+          linear-gradient(180deg, rgba(181, 63, 63, 0.08) 0%, rgba(181, 63, 63, 0.02) 100%),
+          var(--paper-strong);
+        border-color: rgba(181, 63, 63, 0.16);
+      }
+
+      .section.accent-blue {
+        background:
+          linear-gradient(180deg, rgba(31, 111, 235, 0.08) 0%, rgba(31, 111, 235, 0.02) 100%),
+          var(--paper-strong);
+        border-color: rgba(31, 111, 235, 0.16);
+      }
+
+      .section-label {
+        display: inline-flex;
+        margin-bottom: 10px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .label-red {
+        background: var(--red-soft);
+        color: var(--red);
+      }
+
+      .label-amber {
+        background: var(--amber-soft);
+        color: var(--amber);
+      }
+
+      .label-blue {
+        background: var(--blue-soft);
+        color: var(--blue);
+      }
+
+      .label-green {
+        background: var(--green-soft);
+        color: var(--green);
+      }
+
+      .judgment-headline {
+        margin: 0 0 8px;
+        font-size: 26px;
+        line-height: 1.2;
+        letter-spacing: -0.03em;
+      }
+
+      .section p,
+      .section li {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.72;
+      }
+
+      .section strong {
+        color: var(--ink);
+      }
+
+      .meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+
+      .meta-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: rgba(29, 36, 48, 0.06);
+        color: var(--ink);
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .section ul {
+        margin: 0;
+        padding-left: 18px;
+        display: grid;
+        gap: 8px;
+      }
+
+      .link-list {
+        display: grid;
+        gap: 10px;
+      }
+
+      .news-link {
+        display: grid;
+        gap: 4px;
+      }
+
+      .news-link a {
+        color: var(--blue);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      .news-link a:hover {
+        text-decoration: underline;
+      }
+
+      .news-meta {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .notice-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 4px;
+      }
+
+      .notice-tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(29, 36, 48, 0.06);
+        color: var(--ink);
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .action-wrap {
+        display: grid;
+        gap: 12px;
+      }
+
+      .action-box {
+        display: grid;
+        gap: 10px;
+        padding: 16px 16px 14px;
+        border-radius: var(--radius-lg);
+        border: 1px solid rgba(31, 111, 235, 0.16);
+        background:
+          linear-gradient(180deg, rgba(31, 111, 235, 0.08) 0%, rgba(31, 111, 235, 0.02) 100%),
+          var(--paper-strong);
+      }
+
+      .action-box h4 {
+        margin: 0;
+        font-size: 17px;
+        letter-spacing: -0.02em;
+      }
+
+      .confirm-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 48px;
+        border: none;
+        border-radius: 14px;
+        background: linear-gradient(135deg, var(--blue) 0%, var(--blue-strong) 100%);
+        color: white;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        box-shadow: 0 16px 32px rgba(31, 111, 235, 0.18);
+      }
+
+      .mini-note {
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.6;
+      }
+
+      .footer-line {
+        margin-top: 4px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .review-strip {
+        margin-top: 28px;
+        padding: 18px 18px 16px;
+        border-radius: var(--radius-xl);
+        border: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.68);
+      }
+
+      .review-strip h3 {
+        margin: 0 0 10px;
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+
+      .review-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .review-item {
+        padding: 14px;
+        border-radius: var(--radius-md);
+        background: white;
+        border: 1px solid var(--line);
+      }
+
+      .review-item strong {
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      .review-item span {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.65;
+      }
+
+      @media (max-width: 1080px) {
+        .hero-grid,
+        .compare,
+        .review-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .shell {
+          padding: 28px 16px 52px;
+        }
+
+        .card-header {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .title {
+          font-size: 20px;
+        }
+
+        .judgment-headline {
+          font-size: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <span class="eyebrow">HTML 预览 · 博彩突发通知卡 · 群聊 / 私聊双场景对照</span>
+        <h1>把“普通通知壳”改成“管理层可扫读的突发情报卡”</h1>
+        <p>
+          这页不是线框图，而是接近最终成品的样式预览。左边是群聊里的突发广播卡，只负责把判断和影响讲清楚；
+          右边是重要消息触发后的私聊确认卡，在同一事实底稿上额外补足收件原因、确认动作和提醒节奏。
+        </p>
+        <div class="hero-grid">
+          <div class="principle-box">
+            <span class="principle-title">设计原则</span>
+            <ul>
+              <li>先讲 <strong>突发判断</strong>，再讲事实、影响和待确认点。</li>
+              <li>群卡不要求确认，私聊卡才承接重要消息签收闭环。</li>
+              <li>必须显式展示 <strong>证据时间 / 置信提示 / 下一步关注</strong>，避免把旧闻包装成突发。</li>
+            </ul>
+          </div>
+          <div class="principle-box">
+            <span class="principle-title">当前样式想解决的问题</span>
+            <ul>
+              <li>不再把所有内容塞进一个 markdown 大块。</li>
+              <li>不再让群卡和私聊卡只差一个按钮。</li>
+              <li>不再把“发生了什么”和“为什么重要”混成一段长摘要。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="compare">
+        <article class="panel">
+          <header class="panel-head">
+            <h2 class="panel-title">群聊突发通知卡</h2>
+            <span class="panel-note">负责广播判断，不需要人工确认</span>
+          </header>
+          <div class="card">
+            <div class="card-header alert">
+              <div class="title-block">
+                <h3 class="title">突发监管动态</h3>
+                <span class="subtitle">面向群聊广播 · 高优先级监管变化</span>
+              </div>
+              <span class="status-pill alert">HIGH SIGNAL</span>
+            </div>
+            <div class="card-body">
+              <section class="section accent-red">
+                <span class="section-label label-red">突发判断</span>
+                <h4 class="judgment-headline">坦桑尼亚暂停新 slot / route licence 发放，进入窗口短期收紧。</h4>
+                <p>
+                  这不是普通行业动态，而是一条直接影响市场进入节奏和牌照预期的监管动作，值得立即升级关注。
+                </p>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-amber">核心事实</span>
+                <div class="meta-row">
+                  <span class="meta-chip">国家：坦桑尼亚</span>
+                  <span class="meta-chip">机构：Gaming Board of Tanzania</span>
+                  <span class="meta-chip">级别：监管动作</span>
+                </div>
+                <p>
+                  <strong>官方事实：</strong>Gaming Board of Tanzania 发布通知，暂停新的 slot machine / route operation licences。
+                  当前可确认的证据来自监管官网公告，证据时间为 <strong>2026-05-20</strong>。
+                </p>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-blue">业务含义</span>
+                <p>
+                  <strong>判断层：</strong>短期内新增 route / slot 扩张窗口收紧；如果正在评估进入时点、牌照预期或合作谈判节奏，这条变化会直接影响管理层判断。
+                </p>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-amber">当前风险 / 待确认</span>
+                <ul>
+                  <li>暂停范围是否覆盖全部 route variants，尚需后续细则确认。</li>
+                  <li>是否附带过渡期安排，当前证据仍未明确。</li>
+                  <li>如果只有单一来源支持，应继续等监管 FAQ 或补充通知。</li>
+                </ul>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-green">下一步关注</span>
+                <ul>
+                  <li>跟踪官方 FAQ、执行细则和恢复发证条件。</li>
+                  <li>观察其他东非市场是否同步出现收紧动作。</li>
+                  <li>评估是否需要把该国从“进入观察”升级到“重点风险跟踪”。</li>
+                </ul>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-blue">原文链接</span>
+                <div class="link-list">
+                  <div class="news-link">
+                    <a href="https://www.gamingboard.go.tz/announcements/suspension-on-issuance-of-new-slot-machine-route-operation-licences" target="_blank" rel="noreferrer">
+                      Suspension on Issuance of New Slot Machine / Route Operation Licences
+                    </a>
+                    <span class="news-meta">来源：Gaming Board of Tanzania · 发布时间：2026-05-20</span>
+                  </div>
+                </div>
+              </section>
+
+              <div class="notice-strip">
+                <span class="notice-tag">生成时间：2026-05-20 21:40</span>
+                <span class="notice-tag">置信提示：中高，仍待后续细则补强</span>
+                <span class="notice-tag">群卡不需要确认</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <header class="panel-head">
+            <h2 class="panel-title">私聊确认卡</h2>
+            <span class="panel-note">只对重要通知单独发送，承接签收闭环</span>
+          </header>
+          <div class="card">
+            <div class="card-header dm">
+              <div class="title-block">
+                <h3 class="title">重要通知待确认</h3>
+                <span class="subtitle">面向指定成员私聊 · 同一事件底稿 + 确认动作</span>
+              </div>
+              <span class="status-pill dm">ACK REQUIRED</span>
+            </div>
+            <div class="card-body">
+              <section class="section accent-blue">
+                <span class="section-label label-blue">你为什么收到</span>
+                <p>
+                  这条消息被标记为 <strong>重要通知</strong>，且与你负责的东非市场进入评估相关，所以系统除了群里广播外，还单独私聊提醒你确认已知晓。
+                </p>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-red">突发判断</span>
+                <h4 class="judgment-headline">坦桑尼亚监管动作已升级为重点跟踪事项。</h4>
+                <p>
+                  该变化会影响该国新增 route / slot licence 的进入预期，建议尽快纳入你当前的市场评估视图。
+                </p>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-amber">核心事实</span>
+                <p>
+                  Gaming Board of Tanzania 发布通知，暂停新的 slot machine / route operation licences。当前证据来自官方来源，证据时间为 <strong>2026-05-20</strong>。
+                </p>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-green">需确认的动作</span>
+                <div class="action-wrap">
+                  <div class="action-box">
+                    <h4>请确认你已收到并知晓这条动态</h4>
+                    <p>
+                      群里的广播不要求确认，但这条私聊提醒代表该事件已被判定为需要落到个人知晓闭环。
+                    </p>
+                    <button class="confirm-button">确认收到</button>
+                    <span class="mini-note">
+                      72 小时内未确认，将每 24 小时提醒一次；后续可以继续调整为配置项。
+                    </span>
+                  </div>
+                </div>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-amber">当前风险 / 待确认</span>
+                <ul>
+                  <li>是否覆盖全部 route 模式仍待监管补充说明。</li>
+                  <li>若后续口径收紧，可能进一步影响进入排期和商业谈判节奏。</li>
+                </ul>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-blue">下一步关注</span>
+                <ul>
+                  <li>盯后续 FAQ、细则、执行时间和恢复条件。</li>
+                  <li>若 48 小时内出现补充政策，建议自动触发二次更新。</li>
+                </ul>
+              </section>
+
+              <section class="section">
+                <span class="section-label label-blue">原文链接</span>
+                <div class="link-list">
+                  <div class="news-link">
+                    <a href="https://www.gamingboard.go.tz/announcements/suspension-on-issuance-of-new-slot-machine-route-operation-licences" target="_blank" rel="noreferrer">
+                      Suspension on Issuance of New Slot Machine / Route Operation Licences
+                    </a>
+                    <span class="news-meta">来源：Gaming Board of Tanzania · 证据时间：2026-05-20</span>
+                  </div>
+                </div>
+              </section>
+
+              <div class="notice-strip">
+                <span class="notice-tag">收件原因：命中重要通知规则</span>
+                <span class="notice-tag">提醒节奏：24h / 次</span>
+                <span class="notice-tag">过期阈值：72h</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="review-strip">
+        <h3>这页要看的不是“好不好看”，而是三件事</h3>
+        <div class="review-grid">
+          <div class="review-item">
+            <strong>1. 群卡和私聊卡是否职责清楚</strong>
+            <span>群卡只负责广播判断，私聊卡才承接签收确认和提醒节奏。</span>
+          </div>
+          <div class="review-item">
+            <strong>2. 首屏是否真正结论前置</strong>
+            <span>第一眼应该先看到突发判断，而不是长摘要或来源字段。</span>
+          </div>
+          <div class="review-item">
+            <strong>3. 是否把事实、判断和风险拆开了</strong>
+            <span>避免把模型归纳、旧证据或待确认项误读成已确认事实。</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

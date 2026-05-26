@@ -1,0 +1,1421 @@
+{
+  "samples": [
+    {
+      "id": "cleaning_t1_selector_sample",
+      "source": {
+        "name": "Kenya Regulator",
+        "base_url": "https://regulator.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".article-body",
+          "title_selector": "h1.article-title",
+          "author_selector": ".byline .name",
+          "published_at_selector": "time.published",
+          "published_at_attr": "datetime",
+          "exclude_selectors": [
+            ".share-tools"
+          ]
+        }
+      },
+      "raw_html_path": "html/cleaning_t1_selector_sample.html",
+      "expected_cleaning": {
+        "title": "Kenya Betting Notice",
+        "author": "Policy Desk",
+        "published_at": "2026-04-25T08:30:00+00:00",
+        "clean_text_contains": [
+          "betting license compliance rules"
+        ],
+        "clean_text_excludes": [
+          "Share"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "license_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "cleaning_metadata_fallback_sample",
+      "source": {
+        "name": "Feed Source",
+        "base_url": "https://feed.example.com",
+        "source_tier": "t3",
+        "country": "UG",
+        "crawl_method": "rss",
+        "crawl_interval_hours": 6,
+        "crawl_config": {}
+      },
+      "raw_html": "<p>Uganda betting authority issued a notice on compliance returns.</p>",
+      "metadata": {
+        "title": "Uganda Feed Notice",
+        "author": "Feed Desk",
+        "published_at": "2026-04-25T10:15:00Z"
+      },
+      "expected_cleaning": {
+        "title": "Uganda Feed Notice",
+        "author": "Feed Desk",
+        "published_at": "2026-04-25T10:15:00+00:00",
+        "clean_text_contains": [
+          "Uganda betting authority"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "UG"
+        ]
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "irrelevant_sports_sample",
+      "source": {
+        "name": "Sports Media",
+        "base_url": "https://sports.example.com",
+        "source_tier": "t4",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 12,
+        "crawl_config": {}
+      },
+      "raw_html": "<html><body><article><p>Kenya won the match after a dramatic late goal and fans celebrated in Nairobi.</p></article></body></html>",
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "KE"
+        ]
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "cleaning_multi_selector_sample",
+      "source": {
+        "name": "Kenya Regulator Alt",
+        "base_url": "https://regulator.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selectors": [
+            ".missing-body",
+            ".alt-body"
+          ],
+          "title_selectors": [
+            ".missing-title",
+            "h1.alt-title"
+          ],
+          "author_selectors": [
+            ".byline .missing",
+            ".byline .name"
+          ],
+          "published_at_selectors": [
+            ".missing-time",
+            "time.alt-time"
+          ],
+          "published_at_attr": "datetime"
+        }
+      },
+      "raw_html_path": "html/cleaning_multi_selector_sample.html",
+      "expected_cleaning": {
+        "title": "Alternate Notice Title",
+        "author": "Policy Desk",
+        "published_at": "2026-04-22T09:15:00+00:00",
+        "clean_text_contains": [
+          "advertising controls"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "advertising_restriction"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "cleaning_selector_attribute_sample",
+      "source": {
+        "name": "Kenya Regulator Attr",
+        "base_url": "https://regulator.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".article-body",
+          "title_selector": "h1.article-title",
+          "title_attr": "data-title",
+          "author_selector": ".byline",
+          "author_attr": "data-author",
+          "published_at_selector": "time.published",
+          "published_at_attr": "datetime"
+        }
+      },
+      "raw_html_path": "html/cleaning_selector_attribute_sample.html",
+      "expected_cleaning": {
+        "title": "Attribute Notice Title",
+        "author": "Attr Desk",
+        "published_at": "2026-04-22T09:15:00+00:00",
+        "clean_text_contains": [
+          "advertising controls"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "advertising_restriction"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "published_at_selector_priority_sample",
+      "source": {
+        "name": "Kenya Regulator Time Priority",
+        "base_url": "https://regulator.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "published_at_selector": "time.published",
+          "published_at_attr": "datetime"
+        }
+      },
+      "raw_html_path": "html/published_at_selector_priority_sample.html",
+      "expected_cleaning": {
+        "published_at": "2026-04-22T09:15:00+00:00",
+        "clean_text_contains": [
+          "advertising controls"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "advertising_restriction"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "cleaning_error_short_text_sample",
+      "source": {
+        "name": "Short Text Source",
+        "base_url": "https://regulator.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {}
+      },
+      "raw_html": "<html><body><div> </div></body></html>",
+      "expected_cleaning": {
+        "title": null
+      },
+      "expected_pipeline": {
+        "state": "error",
+        "should_continue": false,
+        "relevance_label": null
+      }
+    },
+    {
+      "id": "cleaning_min_length_override_sample",
+      "source": {
+        "name": "Short Text Override Source",
+        "base_url": "https://regulator.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "min_clean_text_length": 20
+        }
+      },
+      "raw_html": "<html><body><article><p>Kenya regulator updated licensing rules.</p></article></body></html>",
+      "expected_cleaning": {
+        "clean_text_contains": [
+          "licensing rules"
+        ]
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ]
+      }
+    },
+    {
+      "id": "rss_summary_short_sample",
+      "source": {
+        "name": "Uganda Feed Summary",
+        "base_url": "https://feed.example.com",
+        "source_tier": "t3",
+        "country": "UG",
+        "crawl_method": "rss",
+        "crawl_interval_hours": 6,
+        "crawl_config": {}
+      },
+      "raw_html_path": "html/rss_summary_short_sample.html",
+      "expected_pipeline": {
+        "state": "error",
+        "should_continue": false,
+        "relevance_label": null
+      }
+    },
+    {
+      "id": "cleaning_noise_exclusion_sample",
+      "source": {
+        "name": "Kenya Board News",
+        "base_url": "https://board.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".article-detail",
+          "title_selector": "h1.story-title",
+          "author_selector": ".story-meta .author",
+          "published_at_selector": ".story-meta time",
+          "published_at_attr": "datetime",
+          "exclude_selectors": [
+            ".article-detail .share-bar",
+            ".article-detail .related-links",
+            ".article-detail .newsletter"
+          ]
+        }
+      },
+      "raw_html_path": "html/cleaning_noise_exclusion_sample.html",
+      "expected_cleaning": {
+        "title": "Kenya Board Tightens Promo Rules",
+        "author": "Markets Desk",
+        "published_at": "2026-04-24T07:45:00+00:00",
+        "clean_text_contains": [
+          "suspend bonus-led advertising campaigns",
+          "retain campaign records"
+        ],
+        "clean_text_excludes": [
+          "Share this article",
+          "Subscribe for transfer rumours",
+          "Premier League odds"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "advertising_restriction"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "metadata_published_at_priority_sample",
+      "source": {
+        "name": "Kenya Gazette",
+        "base_url": "https://gazette.example.com",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".article-body",
+          "published_at_selector": "time.story-date",
+          "published_at_attr": "datetime"
+        }
+      },
+      "metadata": {
+        "published_at": "2026-04-25T12:00:00Z"
+      },
+      "raw_html_path": "html/metadata_published_at_priority_sample.html",
+      "expected_cleaning": {
+        "published_at": "2026-04-25T12:00:00+00:00",
+        "clean_text_contains": [
+          "compliance reporting rules"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "operating_compliance"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "betting_business_news_sample",
+      "source": {
+        "name": "Sports Biz Wire",
+        "base_url": "https://biz.example.com",
+        "source_tier": "t4",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 12,
+        "crawl_config": {}
+      },
+      "raw_html_path": "html/betting_business_news_sample.html",
+      "expected_relevance": {
+        "label": "no",
+        "countries": []
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "local_betting_business_noise_sample",
+      "source": {
+        "name": "Kenya Sports Biz",
+        "base_url": "https://sportsbiz.example.com",
+        "source_tier": "t4",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 12,
+        "crawl_config": {}
+      },
+      "raw_html_path": "html/local_betting_business_noise_sample.html",
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "KE"
+        ]
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "kenya_bclb_real_notice_sample",
+      "source": {
+        "name": "Kenya BCLB",
+        "base_url": "https://bclb.go.ke",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".post-content",
+          "title_selector": "h1.entry-title",
+          "author_selector": ".entry-meta .author",
+          "published_at_selector": "time.entry-date",
+          "published_at_attr": "datetime",
+          "exclude_selectors": [
+            ".post-content .share-box",
+            ".post-content .related-posts",
+            ".site-footer"
+          ]
+        }
+      },
+      "raw_html_path": "html/kenya_bclb_real_notice_sample.html",
+      "expected_cleaning": {
+        "title": "BCLB Directs Operators to Rework Advertising Materials",
+        "author": "Corporate Affairs",
+        "published_at": "2026-04-24T06:40:00+00:00",
+        "clean_text_contains": [
+          "bonus-led outdoor advertising campaigns",
+          "submit revised campaign creatives"
+        ],
+        "clean_text_excludes": [
+          "Read next",
+          "Share this page"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "license_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "uganda_lgrb_meta_notice_sample",
+      "source": {
+        "name": "Uganda National Lotteries and Gaming Regulatory Board",
+        "base_url": "https://lgrb.go.ug",
+        "source_tier": "t2",
+        "country": "UG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 6,
+        "crawl_config": {}
+      },
+      "raw_html_path": "html/uganda_lgrb_meta_notice_sample.html",
+      "expected_cleaning": {
+        "title": "Uganda Board Clarifies Betting Tax Filing Window",
+        "author": "Regulatory Affairs Unit",
+        "published_at": "2026-04-23T14:05:00+00:00",
+        "clean_text_contains": [
+          "monthly betting tax filings",
+          "retained for compliance review"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "UG"
+        ],
+        "event_type_hint": "tax_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "lslga_title_fallback_sample",
+      "source": {
+        "name": "Lagos State Lotteries and Gaming Authority",
+        "base_url": "https://lslga.org",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".entry-content",
+          "title_selector": "h1.entry-title",
+          "exclude_selectors": [
+            ".entry-content .sharedaddy",
+            ".entry-content .wp-block-social-links",
+            ".entry-content .wp-block-buttons"
+          ]
+        }
+      },
+      "raw_html_path": "html/lslga_title_fallback_sample.html",
+      "expected_cleaning": {
+        "title": "Circulating Blacklist Claims: A Clarification from LSLGA",
+        "author": "lga-admin",
+        "published_at": "2025-09-18T12:42:34+00:00",
+        "clean_text_contains": [
+          "blacklisted several betting operators in Nigeria",
+          "remain duly licensed to operate within Lagos State"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": "license_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "oysgb_regulation_sample",
+      "source": {
+        "name": "Oyo State Gaming and Betting Board",
+        "base_url": "https://oysgb.com.ng",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".post-content",
+          "title_selector": "h1.h2",
+          "author_selector": ".blog-post__author .h6",
+          "exclude_selectors": [
+            ".post-content .mrf-adv",
+            ".post-content .clearfix"
+          ]
+        }
+      },
+      "raw_html_path": "html/oysgb_regulation_sample.html",
+      "expected_cleaning": {
+        "title": "Oyo wins against gaming company on business regulation, registration",
+        "author": "webmaster",
+        "clean_text_contains": [
+          "right of regulation and statutory power to control gaming activities",
+          "obtain license and registration of its gaming activities",
+          "under the protection of the Oyo State gaming law and regulations"
+        ],
+        "clean_text_excludes": [
+          "Advertisement placeholder"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": "license_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "tanzania_gaming_board_pdf_notice_sample",
+      "source": {
+        "name": "Tanzania Gaming Board PDF Notice",
+        "base_url": "https://gamingboard.go.tz",
+        "source_tier": "t2",
+        "country": "TZ",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 12,
+        "crawl_config": {
+          "content_type": "pdf"
+        }
+      },
+      "metadata": {
+        "published_at": "2026-04-21T09:00:00Z"
+      },
+      "raw_html_path": "text/tanzania_gaming_board_pdf_notice_sample.txt",
+      "expected_cleaning": {
+        "published_at": "2026-04-21T09:00:00+00:00",
+        "clean_text_contains": [
+          "weekly AML and KYC compliance returns"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "TZ"
+        ],
+        "event_type_hint": "operating_compliance"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "lslga_central_gaming_bill_real_sample",
+      "source": {
+        "name": "Lagos State Lotteries and Gaming Authority",
+        "base_url": "https://lslga.org",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".entry-content",
+          "title_selector": "h1.entry-title",
+          "exclude_selectors": [
+            ".entry-content .sharedaddy",
+            ".entry-content .wp-block-social-links",
+            ".entry-content .wp-block-buttons"
+          ]
+        }
+      },
+      "raw_html_path": "html/lslga_central_gaming_bill_real_sample.html",
+      "expected_cleaning": {
+        "title": "THE CENTRAL GAMING BILL",
+        "clean_text_contains": [
+          "decline assent to the bill",
+          "betting tax, licensing control and state regulatory powers"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": "tax_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "lslga_regulatory_innovation_award_noise_sample",
+      "source": {
+        "name": "Lagos State Lotteries and Gaming Authority",
+        "base_url": "https://lslga.org",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".entry-content",
+          "title_selector": "h1.entry-title",
+          "exclude_selectors": [
+            ".entry-content .sharedaddy",
+            ".entry-content .wp-block-social-links",
+            ".entry-content .wp-block-buttons"
+          ]
+        }
+      },
+      "raw_html_path": "html/lslga_regulatory_innovation_award_noise_sample.html",
+      "expected_cleaning": {
+        "title": "Regulatory Innovation Award - Lagos State Lotteries and Gaming Authority (LSLGA)",
+        "clean_text_contains": [
+          "received the Regulatory Innovation Award"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "lslga_underage_gambling_intervention_sample",
+      "source": {
+        "name": "Lagos State Lotteries and Gaming Authority",
+        "base_url": "https://lslga.org",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".entry-content",
+          "title_selector": "h1.entry-title",
+          "exclude_selectors": [
+            ".entry-content .sharedaddy",
+            ".entry-content .wp-block-social-links",
+            ".entry-content .wp-block-buttons"
+          ]
+        }
+      },
+      "raw_html_path": "html/lslga_underage_gambling_intervention_sample.html",
+      "expected_cleaning": {
+        "title": "Lagos State, ARD partner to tackle underage gambling with school-based intervention",
+        "clean_text_contains": [
+          "school-based intervention to tackle underage gambling",
+          "responsible gambling, player protection and consumer protection"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": "consumer_protection"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "oysgb_operator_list_low_priority_sample",
+      "source": {
+        "name": "Oyo State Gaming and Betting Board",
+        "base_url": "https://oysgb.com.ng",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".post-content",
+          "title_selector": "h1.h2",
+          "author_selector": ".blog-post__author .h6",
+          "exclude_selectors": [
+            ".post-content .mrf-adv",
+            ".post-content .clearfix"
+          ]
+        }
+      },
+      "raw_html_path": "html/oysgb_operator_list_low_priority_sample.html",
+      "expected_cleaning": {
+        "title": "List Of Gaming Operators And Their Contact Details",
+        "author": "webmaster",
+        "clean_text_contains": [
+          "Licensed betting operators are listed with company addresses and contact details"
+        ],
+        "clean_text_excludes": [
+          "pdf-embedder",
+          "LIST-OF-GAMING-OPERATORS-AND-ADDRESSES"
+        ]
+      },
+      "expected_relevance": {
+        "label": "uncertain",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "uncertain"
+      }
+    },
+    {
+      "id": "oysgb_stakeholder_forum_noise_sample",
+      "source": {
+        "name": "Oyo State Gaming and Betting Board",
+        "base_url": "https://oysgb.com.ng",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".post-content",
+          "title_selector": "h1.h2",
+          "author_selector": ".blog-post__author .h6",
+          "exclude_selectors": [
+            ".post-content .mrf-adv",
+            ".post-content .clearfix"
+          ]
+        }
+      },
+      "raw_html_path": "html/oysgb_stakeholder_forum_noise_sample.html",
+      "expected_cleaning": {
+        "title": "Gaming Board Stakeholders' Interactive forum",
+        "author": "webmaster",
+        "clean_text_contains": [
+          "Stakeholders in the Gaming Industry to its Stakeholders"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "oysgb_covid_support_noise_sample",
+      "source": {
+        "name": "Oyo State Gaming and Betting Board",
+        "base_url": "https://oysgb.com.ng",
+        "source_tier": "t1",
+        "country": "NG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".post-content",
+          "title_selector": "h1.h2",
+          "author_selector": ".blog-post__author .h6",
+          "exclude_selectors": [
+            ".post-content .mrf-adv",
+            ".post-content .clearfix"
+          ]
+        }
+      },
+      "raw_html_path": "html/oysgb_covid_support_noise_sample.html",
+      "expected_cleaning": {
+        "title": "OYO State Government Receives Supports From Gaming Operators Against COVID-19 Pandemic",
+        "author": "webmaster",
+        "clean_text_contains": [
+          "kind donation of a state of the art Ambulance",
+          "does not announce a concrete regulatory action"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "NG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "kenya_bclb_license_renewal_directive_sample",
+      "source": {
+        "name": "Betting Control and Licensing Board",
+        "base_url": "https://bclb.go.ke",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".post-content",
+          "title_selector": "h1.entry-title",
+          "author_selector": ".entry-meta .author",
+          "published_at_selector": "time.entry-date",
+          "published_at_attr": "datetime",
+          "exclude_selectors": [
+            ".post-content .share-box",
+            ".post-content .related-posts"
+          ]
+        }
+      },
+      "raw_html_path": "html/kenya_bclb_license_renewal_directive_sample.html",
+      "expected_cleaning": {
+        "title": "Notice to Betting Operators on License Renewal Documentation",
+        "author": "Licensing Department",
+        "published_at": "2026-04-20T07:30:00+00:00",
+        "clean_text_contains": [
+          "betting operators seeking license renewal in Kenya",
+          "required compliance records through the Board portal"
+        ],
+        "clean_text_excludes": [
+          "Share this notice",
+          "Related item"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": "license_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "kenya_bclb_awards_conference_noise_sample",
+      "source": {
+        "name": "Betting Control and Licensing Board",
+        "base_url": "https://bclb.go.ke",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".post-content",
+          "title_selector": "h1.entry-title",
+          "author_selector": ".entry-meta .author",
+          "published_at_selector": "time.entry-date",
+          "published_at_attr": "datetime",
+          "exclude_selectors": [
+            ".post-content .share-box",
+            ".post-content .related-posts"
+          ]
+        }
+      },
+      "raw_html_path": "html/kenya_bclb_awards_conference_noise_sample.html",
+      "expected_cleaning": {
+        "title": "BCLB Recognised at Public Service Excellence Awards",
+        "author": "Corporate Communications",
+        "published_at": "2026-04-18T11:00:00+00:00",
+        "clean_text_contains": [
+          "received an award for digital service delivery",
+          "Nairobi public service conference"
+        ],
+        "clean_text_excludes": [
+          "Share this update",
+          "More photos"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "uganda_lgrb_aml_compliance_directive_sample",
+      "source": {
+        "name": "National Lotteries and Gaming Regulatory Board",
+        "base_url": "https://lgrb.go.ug",
+        "source_tier": "t1",
+        "country": "UG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".entry-content",
+          "title_selector": "h1.page-title",
+          "exclude_selectors": [
+            ".entry-content .widget"
+          ]
+        }
+      },
+      "raw_html_path": "html/uganda_lgrb_aml_compliance_directive_sample.html",
+      "expected_cleaning": {
+        "title": "Directive on AML Returns for Online Betting Operators",
+        "author": "Compliance Directorate",
+        "published_at": "2026-04-19T08:10:00+00:00",
+        "clean_text_contains": [
+          "weekly AML and KYC returns through the operator portal",
+          "customer due-diligence records"
+        ],
+        "clean_text_excludes": [
+          "Latest events and photo gallery"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "UG"
+        ],
+        "event_type_hint": "operating_compliance"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "uganda_lgrb_stakeholder_workshop_noise_sample",
+      "source": {
+        "name": "National Lotteries and Gaming Regulatory Board",
+        "base_url": "https://lgrb.go.ug",
+        "source_tier": "t1",
+        "country": "UG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".entry-content",
+          "title_selector": "h1.page-title",
+          "author_selector": ".meta .posted-by",
+          "published_at_selector": ".meta .posted-on",
+          "published_at_attr": "datetime",
+          "exclude_selectors": [
+            ".entry-content .widget"
+          ]
+        }
+      },
+      "raw_html_path": "html/uganda_lgrb_stakeholder_workshop_noise_sample.html",
+      "expected_cleaning": {
+        "title": "Stakeholder Engagement Workshop for Gaming Sector",
+        "author": "Communications Office",
+        "published_at": "2026-04-17T09:25:00+00:00",
+        "clean_text_contains": [
+          "stakeholder engagement workshop in Kampala",
+          "network with Board staff and partner agencies"
+        ],
+        "clean_text_excludes": [
+          "Contact us and subscribe"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "UG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "uganda_lgrb_media_collaboration_noise_sample",
+      "source": {
+        "name": "National Lotteries and Gaming Regulatory Board",
+        "base_url": "https://lgrb.go.ug",
+        "source_tier": "t1",
+        "country": "UG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {}
+      },
+      "metadata": {
+        "url": "https://lgrb.go.ug/nlgrb-strengthens-collaboration-with-the-media-in-northern-uganda/"
+      },
+      "raw_html_path": "html/uganda_lgrb_media_collaboration_noise_sample.html",
+      "expected_cleaning": {
+        "title": "NLGRB strengthens collaboration with the Media in Northern Uganda",
+        "clean_text_contains": [
+          "stakeholder engagement with the media in Northern Uganda",
+          "enlighten journalists on the Board’s mandate",
+          "foster collaboration in enforcement and compliance"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "UG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "uganda_lgrb_ncems_training_noise_sample",
+      "source": {
+        "name": "National Lotteries and Gaming Regulatory Board",
+        "base_url": "https://lgrb.go.ug",
+        "source_tier": "t1",
+        "country": "UG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {}
+      },
+      "metadata": {
+        "url": "https://lgrb.go.ug/nlgrb-and-nita-u-it-delegation-undertakes-ncems-technical-training-in-slovenia/"
+      },
+      "raw_html_path": "html/uganda_lgrb_ncems_training_noise_sample.html",
+      "expected_cleaning": {
+        "title": "NLGRB and NITA-U IT Delegation Undertakes NCEMS Technical Training in Slovenia",
+        "published_at": "2026-03-05T18:51:10+00:00",
+        "clean_text_contains": [
+          "technical training programme on the National Central Electronic Monitoring System",
+          "strengthen the team’s technical capacity"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "UG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "uganda_lgrb_sigma_summit_noise_sample",
+      "source": {
+        "name": "National Lotteries and Gaming Regulatory Board",
+        "base_url": "https://lgrb.go.ug",
+        "source_tier": "t1",
+        "country": "UG",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {}
+      },
+      "metadata": {
+        "url": "https://lgrb.go.ug/nlgrb-joins-african-regulators-to-advance-harmonized-gaming-regulation-at-sigma-africa-summi/"
+      },
+      "raw_html_path": "html/uganda_lgrb_sigma_summit_noise_sample.html",
+      "expected_cleaning": {
+        "title": "NLGRB JOINS AFRICAN REGULATORS TO ADVANCE HARMONIZED GAMING REGULATION AT SiGMA AFRICA SUMMIT",
+        "published_at": "2026-03-12T08:30:00+00:00",
+        "clean_text_contains": [
+          "convened to discuss the future of gaming regulation in Africa",
+          "provided a platform for regulators",
+          "panel discussion titled “Regulating Africa: Putting the Player First.”"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "UG"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "tanzania_gaming_board_license_fee_notice_sample",
+      "source": {
+        "name": "Gaming Board of Tanzania",
+        "base_url": "https://www.gamingboard.go.tz",
+        "source_tier": "t1",
+        "country": "TZ",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_type": "pdf"
+        }
+      },
+      "metadata": {
+        "title": "Gaming Board of Tanzania Public Notice No. 2 of 2026",
+        "author": "Gaming Board of Tanzania",
+        "published_at": "2026-04-15T12:00:00Z"
+      },
+      "raw_html_path": "text/tanzania_gaming_board_license_fee_notice_sample.txt",
+      "expected_cleaning": {
+        "title": "Gaming Board of Tanzania Public Notice No. 2 of 2026",
+        "author": "Gaming Board of Tanzania",
+        "published_at": "2026-04-15T12:00:00+00:00",
+        "clean_text_contains": [
+          "revised license renewal fee through the Government e-payment gateway",
+          "operators must keep payment receipts for inspection"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "TZ"
+        ],
+        "event_type_hint": "tax_change"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "tanzania_gaming_board_charity_outreach_noise_sample",
+      "source": {
+        "name": "Gaming Board of Tanzania",
+        "base_url": "https://www.gamingboard.go.tz",
+        "source_tier": "t1",
+        "country": "TZ",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".article-content",
+          "title_selector": "h1.entry-title",
+          "author_selector": ".entry-meta .author-name",
+          "published_at_selector": "time.published",
+          "published_at_attr": "datetime"
+        }
+      },
+      "raw_html_path": "html/tanzania_gaming_board_charity_outreach_noise_sample.html",
+      "expected_cleaning": {
+        "title": "Gaming Board of Tanzania Joins Community Charity Walk",
+        "author": "Public Relations Unit",
+        "published_at": "2026-04-16T10:45:00+00:00",
+        "clean_text_contains": [
+          "community charity walk in Dar es Salaam",
+          "donation to a local foundation supporting youth sports"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "TZ"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "tanzania_gaming_board_tree_planting_noise_sample",
+      "source": {
+        "name": "Gaming Board of Tanzania",
+        "base_url": "https://www.gamingboard.go.tz",
+        "source_tier": "t1",
+        "country": "TZ",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".page-content",
+          "title_selector": "h1",
+          "published_at_selector": "time",
+          "published_at_attr": "datetime"
+        }
+      },
+      "metadata": {
+        "url": "https://www.gamingboard.go.tz/news/gaming-board-of-tanzania-sponsors-tree-planting-initiative-in-dodoma"
+      },
+      "raw_html_path": "html/tanzania_gaming_board_tree_planting_noise_sample.html",
+      "expected_cleaning": {
+        "title": "Gaming Board of Tanzania Sponsors Tree Planting Initiative in Dodoma",
+        "published_at": "2026-04-09T09:00:00+00:00",
+        "clean_text_contains": [
+          "sponsorship amounting to TZS 10.4 million",
+          "tree planting initiative",
+          "environmental sustainability"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "TZ"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "tanzania_gaming_board_minors_betting_warning_sample",
+      "source": {
+        "name": "Gaming Board of Tanzania",
+        "base_url": "https://www.gamingboard.go.tz",
+        "source_tier": "t1",
+        "country": "TZ",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".page-content",
+          "title_selector": "h1",
+          "published_at_selector": "time",
+          "published_at_attr": "datetime"
+        }
+      },
+      "metadata": {
+        "url": "https://www.gamingboard.go.tz/news/tanzanian-parents-urged-to-curb-minors-access-to-playstation-betting-games"
+      },
+      "raw_html_path": "html/tanzania_gaming_board_minors_betting_warning_sample.html",
+      "expected_cleaning": {
+        "title": "Tanzanian parents urged to curb minors’ access to PlayStation betting games",
+        "published_at": "2025-09-04T08:00:00+00:00",
+        "clean_text_contains": [
+          "prevent their exposure to gambling-related activities",
+          "minors at significant risk",
+          "strengthen age-control practices"
+        ]
+      },
+      "expected_relevance": {
+        "label": "yes",
+        "countries": [
+          "TZ"
+        ],
+        "event_type_hint": "consumer_protection"
+      },
+      "expected_pipeline": {
+        "state": "matching",
+        "should_continue": true,
+        "relevance_label": "yes"
+      }
+    },
+    {
+      "id": "kenya_bclb_redirect_stub_noise_sample",
+      "source": {
+        "name": "Betting Control and Licensing Board",
+        "base_url": "https://bclb.go.ke",
+        "source_tier": "t1",
+        "country": "KE",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {}
+      },
+      "metadata": {
+        "url": "https://bclb.go.ke/"
+      },
+      "raw_html_path": "html/kenya_bclb_redirect_stub_noise_sample.html",
+      "expected_cleaning": {
+        "title": "Redirecting...",
+        "clean_text_contains": [
+          "If you are not redirected automatically",
+          "Gambling Regulatory Authority"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "KE"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    },
+    {
+      "id": "tanzania_gaming_board_archive_listing_noise_sample",
+      "source": {
+        "name": "Gaming Board of Tanzania",
+        "base_url": "https://www.gamingboard.go.tz",
+        "source_tier": "t1",
+        "country": "TZ",
+        "crawl_method": "crawler",
+        "crawl_interval_hours": 4,
+        "crawl_config": {
+          "content_selector": ".page-content",
+          "title_selector": "h1"
+        }
+      },
+      "metadata": {
+        "url": "https://www.gamingboard.go.tz/news/archive/example"
+      },
+      "raw_html_path": "html/tanzania_gaming_board_archive_listing_noise_sample.html",
+      "expected_cleaning": {
+        "title": "News - April, 2026",
+        "clean_text_contains": [
+          "Gaming sector Contributes to Government Revenue",
+          "GBT Participates in SiGMA Africa"
+        ]
+      },
+      "expected_relevance": {
+        "label": "no",
+        "countries": [
+          "TZ"
+        ],
+        "event_type_hint": null
+      },
+      "expected_pipeline": {
+        "state": "filtered",
+        "should_continue": false,
+        "relevance_label": "no"
+      }
+    }
+  ]
+}

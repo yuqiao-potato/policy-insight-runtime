@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QA问答卡样式预览</title>
+    <style>
+      :root {
+        --bg: #f4efe6;
+        --paper: #fffdf8;
+        --paper-strong: #fffaf0;
+        --ink: #1e2430;
+        --muted: #667085;
+        --line: rgba(30, 36, 48, 0.12);
+        --blue: #1f6feb;
+        --blue-strong: #0b4fa8;
+        --blue-soft: rgba(31, 111, 235, 0.12);
+        --amber: #c77d1f;
+        --amber-soft: rgba(199, 125, 31, 0.12);
+        --green: #1f8f67;
+        --green-soft: rgba(31, 143, 103, 0.12);
+        --shadow: 0 24px 60px rgba(35, 39, 47, 0.12);
+        --radius-xl: 28px;
+        --radius-lg: 20px;
+        --radius-md: 14px;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top left, rgba(31, 111, 235, 0.12), transparent 28%),
+          radial-gradient(circle at top right, rgba(199, 125, 31, 0.12), transparent 22%),
+          linear-gradient(180deg, #f8f4ec 0%, var(--bg) 100%);
+      }
+
+      a { color: inherit; }
+
+      .shell {
+        max-width: 1360px;
+        margin: 0 auto;
+        padding: 48px 28px 72px;
+      }
+
+      .hero {
+        display: grid;
+        gap: 18px;
+        margin-bottom: 34px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        width: fit-content;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(30, 36, 48, 0.06);
+        color: var(--muted);
+        font-size: 13px;
+        letter-spacing: 0.04em;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(32px, 5vw, 54px);
+        line-height: 1.04;
+        letter-spacing: -0.04em;
+      }
+
+      .hero p {
+        margin: 0;
+        max-width: 900px;
+        color: var(--muted);
+        font-size: 17px;
+        line-height: 1.7;
+      }
+
+      .card {
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: var(--radius-xl);
+        background: var(--paper);
+        box-shadow: var(--shadow);
+      }
+
+      .card-header {
+        display: flex;
+        justify-content: space-between;
+        gap: 14px;
+        align-items: center;
+        padding: 18px 20px;
+        color: white;
+        background:
+          linear-gradient(135deg, rgba(31, 111, 235, 0.98) 0%, rgba(11, 79, 168, 0.97) 60%, rgba(34, 46, 84, 0.98) 100%);
+      }
+
+      .title-block {
+        display: grid;
+        gap: 6px;
+      }
+
+      .title {
+        margin: 0;
+        font-size: 22px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+      }
+
+      .subtitle {
+        font-size: 13px;
+        opacity: 0.88;
+      }
+
+      .status-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+        background: rgba(255, 255, 255, 0.18);
+      }
+
+      .card-body {
+        padding: 20px;
+        display: grid;
+        gap: 14px;
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .tag {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(30, 36, 48, 0.06);
+        color: var(--ink);
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .section {
+        padding: 16px 16px 15px;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--line);
+        background:
+          linear-gradient(180deg, rgba(31, 111, 235, 0.08) 0%, rgba(31, 111, 235, 0.02) 100%),
+          var(--paper-strong);
+      }
+
+      .section-label {
+        display: inline-flex;
+        margin-bottom: 10px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+      }
+
+      .label-blue { background: var(--blue-soft); color: var(--blue); }
+      .label-amber { background: var(--amber-soft); color: var(--amber); }
+      .label-green { background: var(--green-soft); color: var(--green); }
+
+      .section h3 {
+        margin: 0 0 8px;
+        font-size: 24px;
+        line-height: 1.2;
+        letter-spacing: -0.03em;
+      }
+
+      .section p,
+      .section li {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.72;
+      }
+
+      .section ul {
+        margin: 0;
+        padding-left: 18px;
+        display: grid;
+        gap: 8px;
+      }
+
+      .source-box {
+        padding: 16px 18px;
+        border-radius: var(--radius-lg);
+        background: white;
+        border: 1px solid var(--line);
+      }
+
+      .source-box ul {
+        margin: 0;
+        padding-left: 18px;
+        display: grid;
+        gap: 8px;
+        color: var(--muted);
+        line-height: 1.65;
+      }
+
+      .source-box a {
+        color: var(--blue);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .source-box a:hover { text-decoration: underline; }
+
+      .grid {
+        display: grid;
+        gap: 14px;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .mini {
+        display: grid;
+        gap: 12px;
+      }
+
+      .mini-card {
+        padding: 16px 16px 14px;
+        border-radius: var(--radius-lg);
+        border: 1px solid var(--line);
+        background: white;
+      }
+
+      .mini-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 10px;
+        flex-wrap: wrap;
+      }
+
+      .mini-top strong {
+        font-size: 15px;
+      }
+
+      .mini-top span {
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .mini-card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      @media (max-width: 960px) {
+        .two-col { grid-template-columns: 1fr; }
+      }
+
+      @media (max-width: 640px) {
+        .shell { padding: 28px 16px 52px; }
+        .card-header { flex-direction: column; align-items: flex-start; }
+        .title { font-size: 20px; }
+        .section h3 { font-size: 22px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <span class="eyebrow">HTML 预览 · QA问答卡 · 新闻标题超链接</span>
+        <h1>把飞书问答做成可扫读的“QA问答”卡片</h1>
+        <p>统一标题、统一标签、统一来源超链接；正文按回答类型分块，不再把所有内容塞进一大段 markdown。</p>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <div class="title-block">
+            <h2 class="title">QA问答</h2>
+            <span class="subtitle">私聊优先 · 适合管理层快速扫读</span>
+          </div>
+          <span class="status-pill">briefing · 坦桑尼亚 · 最近</span>
+        </div>
+        <div class="card-body">
+          <div class="grid">
+            <section class="section">
+              <span class="section-label label-blue">一句结论</span>
+              <h3>当前最值得关注的是坦桑尼亚牌照暂停这条监管动作</h3>
+              <p>这条动态会直接影响市场进入节奏和新增扩张预期，优先级高于一般宣传或弱信号内容。</p>
+            </section>
+
+            <section class="section">
+              <span class="section-label label-amber">建议继续追问</span>
+              <ul>
+                <li>这条动态会先影响哪些国家或机构？</li>
+                <li>接下来最值得继续跟踪的官方信号是什么？</li>
+              </ul>
+            </section>
+
+            <section class="section">
+              <span class="section-label label-green">来源</span>
+              <ul>
+                <li><a href="https://example.com/tz/notice">Licensing notice</a></li>
+                <li><a href="https://example.com/tz/faq">Tanzania Gaming Board FAQ</a></li>
+                <li><a href="https://example.com/tz/update">Regulatory update</a></li>
+              </ul>
+            </section>
+
+            <div class="two-col">
+              <div class="mini">
+                <div class="mini-card">
+                  <div class="mini-top">
+                    <strong>factual 示例</strong>
+                    <span>核心事实</span>
+                  </div>
+                  <p>监管机构发布了新的牌照续期时间表。</p>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-top">
+                    <strong>knowledge 示例</strong>
+                    <span>归纳判断</span>
+                  </div>
+                  <p>基于当前事件证据，可初步判断：这更像是一次监管讨论信号，而不是已经生效的新规。</p>
+                </div>
+              </div>
+
+              <div class="mini">
+                <div class="mini-card">
+                  <div class="mini-top">
+                    <strong>inventory 示例</strong>
+                    <span>清单概览</span>
+                  </div>
+                  <p>当前跟踪的监管机构有 3 个：A、B、C。</p>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-top">
+                    <strong>ops 示例</strong>
+                    <span>运行状态</span>
+                  </div>
+                  <p>当前运行状态：运行正常。数据库就绪，Lark 接入已配置。</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

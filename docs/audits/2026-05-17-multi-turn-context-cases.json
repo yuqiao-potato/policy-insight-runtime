@@ -1,0 +1,158 @@
+[
+  {
+    "id": "MT001",
+    "bucket": "same_topic_explicit_followup",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些博彩动态",
+        "thread_id": "mt-thread-001-a"
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "mt-thread-001-a"
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "mt-thread-001-a"
+      }
+    ]
+  },
+  {
+    "id": "MT002",
+    "bucket": "same_topic_ambiguous_pronoun",
+    "turns": [
+      {
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "mt-thread-002-a"
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "mt-thread-002-a"
+      }
+    ]
+  },
+  {
+    "id": "MT003",
+    "bucket": "country_switch_without_reset",
+    "turns": [
+      {
+        "query": "肯尼亚最近有什么博彩动态",
+        "thread_id": "mt-thread-003-a"
+      },
+      {
+        "query": "那坦桑尼亚呢",
+        "thread_id": "mt-thread-003-a"
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "mt-thread-003-a"
+      }
+    ]
+  },
+  {
+    "id": "MT004",
+    "bucket": "inventory_to_evidence_followup",
+    "turns": [
+      {
+        "query": "尼日利亚有哪些监管机构",
+        "thread_id": "mt-thread-004-a"
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "mt-thread-004-a"
+      }
+    ]
+  },
+  {
+    "id": "MT005",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你能做什么",
+        "thread_id": "mt-thread-005-a"
+      },
+      {
+        "query": "那你给我看乌干达最新新闻",
+        "thread_id": "mt-thread-005-a"
+      }
+    ]
+  },
+  {
+    "id": "MT006",
+    "bucket": "cross_domain_pronoun_drift",
+    "turns": [
+      {
+        "query": "当前运行状态正常吗",
+        "thread_id": "mt-thread-006-a"
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "mt-thread-006-a"
+      }
+    ]
+  },
+  {
+    "id": "MT007",
+    "bucket": "explicit_country_followup_recovery",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些博彩动态",
+        "thread_id": "mt-thread-007-a"
+      },
+      {
+        "query": "乌干达最近呢",
+        "thread_id": "mt-thread-007-a"
+      },
+      {
+        "query": "根据乌干达这条，可以归纳出什么知识结论",
+        "thread_id": "mt-thread-007-a"
+      }
+    ]
+  },
+  {
+    "id": "MT008",
+    "bucket": "reply_followup_without_focus_slots",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些博彩动态",
+        "thread_id": "omt_reply_focus_1"
+      },
+      {
+        "query": "这条是谁发的",
+        "thread_id": "omt_reply_focus_1"
+      },
+      {
+        "query": "再说核心事实",
+        "thread_id": "omt_reply_focus_1"
+      }
+    ]
+  },
+  {
+    "id": "MT009",
+    "bucket": "knowledge_mode_synonym_followup",
+    "turns": [
+      {
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "mt-thread-009-a"
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "mt-thread-009-a"
+      }
+    ]
+  },
+  {
+    "id": "MT010",
+    "bucket": "compound_followup_after_briefing",
+    "turns": [
+      {
+        "query": "肯尼亚最近的博彩政策新闻给我总结一下",
+        "thread_id": "mt-thread-010-a"
+      },
+      {
+        "query": "把监管机构也告诉我",
+        "thread_id": "mt-thread-010-a"
+      }
+    ]
+  }
+]

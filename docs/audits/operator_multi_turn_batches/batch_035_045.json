@@ -1,0 +1,1134 @@
+[
+  {
+    "id": "OMT100-035",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "坦桑尼亚最新有什么新闻",
+        "thread_id": "omt100-b4-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "围绕 坦桑尼亚，当前最值得关注的是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society",
+            "source_name": "Gaming Board of Tanzania",
+            "article_title": "GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.97,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "把监管机构也告诉我",
+        "thread_id": "omt100-b4-05",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "坦桑尼亚当前跟踪的监管机构有：共 1 个，Gaming Board of Tanzania",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.93,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "那新闻源主要有哪些",
+        "thread_id": "omt100-b4-05",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "坦桑尼亚当前重点跟踪的新闻源有：共 1 个，The Citizen Tanzania",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.96,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-036",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "乌干达最近有哪些监管动态",
+        "thread_id": "omt100-b4-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "围绕 乌干达，当前最值得关注的是：乌干达国家彩票与博彩监管委员会加强未成年人保护宣传，面向Masindi和Kiryandongo地区多所学校开展负责任博彩教育，提醒学生远离未成年人博彩风险。",
+        "citations": [
+          {
+            "source_url": "https://lgrb.go.ug/protecting-minors-nlgrb-sensitises-students-on-the-dangers-of-underage-gaming",
+            "source_name": "National Lotteries and Gaming Regulatory Board",
+            "article_title": "Protecting Minors: NLGRB Sensitises Students on the Dangers of Underage Gaming",
+            "event_id": "99bbb3b1-c03e-4e9f-8c80-1a6d6c30f3eb"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "这个国家有哪些监管机构",
+        "thread_id": "omt100-b4-06",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "乌干达当前跟踪的监管机构有：共 1 个，National Lotteries and Gaming Regulatory Board",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.91,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "这个国家的新闻源有哪些",
+        "thread_id": "omt100-b4-06",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "乌干达当前重点跟踪的新闻源有：共 2 个，Daily Monitor Uganda、Independent Uganda",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.9,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-037",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "请总结一下尼日利亚最近的博彩新闻",
+        "thread_id": "omt100-b4-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        },
+        "answer": "围绕 尼日利亚，当前最值得关注的是：尼日利亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Governor of Lagos State, he established the Lagos State Lotteries Board；Tier-1 影响评级为中；关键词包括 betting, bet, gambling, lottery。",
+        "citations": [
+          {
+            "source_url": "https://lslga.org/the-central-gaming-bill",
+            "source_name": "Lagos State Lotteries and Gaming Authority",
+            "article_title": "THE CENTRAL GAMING BILL",
+            "event_id": "24cb9a4a-ce98-495f-ba6a-2fb63f34381d"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.94,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那监管机构有哪些",
+        "thread_id": "omt100-b4-07",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        },
+        "answer": "尼日利亚当前跟踪的监管机构有：共 4 个，Lagos State Lotteries and Gaming Authority、Oyo State Gaming and Betting Board、FCT Lottery Regulatory Office、Federation of State Gaming Regulators of Nigeria",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.93,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "顺便告诉我新闻来源",
+        "thread_id": "omt100-b4-07",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        },
+        "answer": "尼日利亚当前重点跟踪的新闻源有：共 5 个，BusinessDay Nigeria、The Guardian Nigeria、Premium Times Nigeria、Punch Nigeria、Vanguard Nigeria",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.92,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-038",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "肯尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b4-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        },
+        "answer": "围绕 肯尼亚，当前最值得关注的是：肯尼亚发布《2026年博彩管制（国家彩票）条例》，为国家彩票设立许可、在线系统技术标准、身份与年龄核验、广告规范、最低资本、关键员工许可及合规持续义务框架。",
+        "citations": [
+          {
+            "source_url": "https://gra.go.ke/wp-content/uploads/2026/03/20.3.26-GAMBLING-CONTROL-NATIONAL-LOTTERY-REGULATIONS.pdf",
+            "source_name": "Betting Control and Licensing Board",
+            "article_title": "20.3.26 GAMBLING CONTROL NATIONAL LOTTERY REGULATIONS",
+            "event_id": "ea4dc14d-ca90-40e2-8c76-fcd787155289"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "顺便把监管机构列一下",
+        "thread_id": "omt100-b4-08",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        },
+        "answer": "肯尼亚当前跟踪的监管机构有：共 1 个，Betting Control and Licensing Board",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.96,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "那媒体来源呢",
+        "thread_id": "omt100-b4-08",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        },
+        "answer": "肯尼亚当前重点跟踪的新闻源有：共 2 个，Daily Nation Kenya、Kenyans.co.ke",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.95,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-039",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "坦桑尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b4-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "围绕 坦桑尼亚，当前最值得关注的是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society",
+            "source_name": "Gaming Board of Tanzania",
+            "article_title": "GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.96,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "把监管机构也告诉我",
+        "thread_id": "omt100-b4-09",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "坦桑尼亚当前跟踪的监管机构有：共 1 个，Gaming Board of Tanzania",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.91,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "那新闻源主要有哪些",
+        "thread_id": "omt100-b4-09",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "坦桑尼亚当前重点跟踪的新闻源有：共 1 个，The Citizen Tanzania",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.96,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-040",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "乌干达最新有什么新闻",
+        "thread_id": "omt100-b4-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "围绕 乌干达，当前最值得关注的是：乌干达 博彩政策事件：综合 1 个来源判断，此事件属于消费者保护；主要发布/牵头机构为 NLGRB SENSITISES KITOORO MARKET COMMUNITY The National Lotteries and Gaming Regulatory Board；Tier-1 影响评级为低；关键词包括 gambling, lotteries, gaming, regulatory。",
+        "citations": [
+          {
+            "source_url": "https://lgrb.go.ug/nlgrb-sensitises-kitooro-market-community",
+            "source_name": "National Lotteries and Gaming Regulatory Board",
+            "article_title": "NLGRB SENSITISES KITOORO MARKET COMMUNITY",
+            "event_id": "d14b4ecb-89f8-49be-95e6-f172cb683af3"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.97,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "这个国家有哪些监管机构",
+        "thread_id": "omt100-b4-10",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "乌干达当前跟踪的监管机构有：共 1 个，National Lotteries and Gaming Regulatory Board",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.96,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "这个国家的新闻源有哪些",
+        "thread_id": "omt100-b4-10",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "乌干达当前重点跟踪的新闻源有：共 2 个，Daily Monitor Uganda、Independent Uganda",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-041",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "乌干达有哪些监管机构",
+        "thread_id": "omt100-b5-01",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "乌干达当前跟踪的监管机构有：共 1 个，National Lotteries and Gaming Regulatory Board",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": false,
+          "router_confidence": 0.95,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "当前无法基于安全且明确的证据回答这个问题。",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "abstain",
+          "resolved_domain": "policy_event",
+          "answer_mode": "none",
+          "presentation_mode": "default",
+          "boundary_candidate": "abstain",
+          "boundary_final": "abstain",
+          "data_surface": "none",
+          "context_used": false,
+          "router_confidence": 0.74,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b5-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        },
+        "answer": "当前无法基于安全且明确的证据回答这个问题。",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "presentation_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-042",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "尼日利亚现在跟踪了哪些监管机构",
+        "thread_id": "omt100-b5-02",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        },
+        "answer": "尼日利亚当前跟踪的监管机构有：共 4 个，Lagos State Lotteries and Gaming Authority、Oyo State Gaming and Betting Board、FCT Lottery Regulatory Office、Federation of State Gaming Regulators of Nigeria",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": false,
+          "router_confidence": 0.95,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        },
+        "answer": "围绕 尼日利亚，当前最值得关注的是：尼日利亚ARCON与各州博彩监管机构签署谅解备忘录，拟自4月起统一博彩广告监管，意味着广告审批与合规要求可能趋于一致。",
+        "citations": [
+          {
+            "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVZERk43WUNTcW1FbFJkd2hKbmJZT3BldFZYbUdNblpyMnZhMXNsZkFfRUhudEk2cW5oN2tzVFo2TXBBZnNtcU43ME1FRmhNUGFRT3JGM1g1MlVNaDNLYnRNRkNlTEhMaS1DRHVQamkyRXJHWGY0WWtVdGpjbFJwXzFDUEFRa19kc2NTOTFKUEdjNWpWRWwtV1VoNzVBek1OZnFJZDhJektOSTBEbVFFWmI4ZTd5T3ZnRlpuQnhKeUFCWWpOMWZ2LWQtNEdfQmpqcmd1V3JweGZUQXky0gHiAUFVX3lxTE1vU0lESUVLWWQ3NFRtNDRTSmVjMFhZVDBGOWhVdTVQQkdLYjRJZnJuZkVmTnBGQ2hzYUZfbFA3Q29ESXhLS0NSMzdZUTVJeGJYejBqdVM0Wmh0NmNyNDNwY2p1YVB0LVZxRlBTQWUyTG9neDM1RTFwOURIVEp2UzhlQWN5Q1pJTjlXeDJGVlJxdUtNckhCVFdmeWs1c0JfRkpEVnE5RlczR0ZseFNJbnpiS2wxbDJGYURhdXFSUkpQUkk1Nk93VkJmWUFTWV84S3ROaURfT1kzV1VtbWx1My00S3c?oc=5",
+            "source_name": "BusinessDay Nigeria",
+            "article_title": "ARCON, state gaming regulators sign MoU to unify gaming advertising regulation effective April - Business News Nigeria",
+            "event_id": "bf6ecaf3-ebee-4c2f-b494-67fa040c5dc4"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b5-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        },
+        "answer": "核心事实是：ARCON, state gaming regulators sign MoU to unify gaming advertising regulation effective April - Business News Nigeria",
+        "citations": [
+          {
+            "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVZERk43WUNTcW1FbFJkd2hKbmJZT3BldFZYbUdNblpyMnZhMXNsZkFfRUhudEk2cW5oN2tzVFo2TXBBZnNtcU43ME1FRmhNUGFRT3JGM1g1MlVNaDNLYnRNRkNlTEhMaS1DRHVQamkyRXJHWGY0WWtVdGpjbFJwXzFDUEFRa19kc2NTOTFKUEdjNWpWRWwtV1VoNzVBek1OZnFJZDhJektOSTBEbVFFWmI4ZTd5T3ZnRlpuQnhKeUFCWWpOMWZ2LWQtNEdfQmpqcmd1V3JweGZUQXky0gHiAUFVX3lxTE1vU0lESUVLWWQ3NFRtNDRTSmVjMFhZVDBGOWhVdTVQQkdLYjRJZnJuZkVmTnBGQ2hzYUZfbFA3Q29ESXhLS0NSMzdZUTVJeGJYejBqdVM0Wmh0NmNyNDNwY2p1YVB0LVZxRlBTQWUyTG9neDM1RTFwOURIVEp2UzhlQWN5Q1pJTjlXeDJGVlJxdUtNckhCVFdmeWs1c0JfRkpEVnE5RlczR0ZseFNJbnpiS2wxbDJGYURhdXFSUkpQUkk1Nk93VkJmWUFTWV84S3ROaURfT1kzV1VtbWx1My00S3c?oc=5",
+            "source_name": "BusinessDay Nigeria",
+            "article_title": "ARCON, state gaming regulators sign MoU to unify gaming advertising regulation effective April - Business News Nigeria",
+            "event_id": "bf6ecaf3-ebee-4c2f-b494-67fa040c5dc4"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "presentation_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.78,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-043",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "肯尼亚的监管机构清单给我",
+        "thread_id": "omt100-b5-03",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        },
+        "answer": "肯尼亚当前跟踪的监管机构有：共 1 个，Betting Control and Licensing Board",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        },
+        "answer": "围绕 肯尼亚，当前最值得关注的是：肯尼亚 博彩政策事件：综合 1 个来源判断，此事件属于牌照调整；主要发布/牵头机构为 Gambling Control Act, the Cabinet Secretary for Public Service；Tier-1 影响评级为严重；关键词包括 bet, gambling, gaming, regulatory。",
+        "citations": [
+          {
+            "source_url": "https://gra.go.ke/wp-content/uploads/2026/03/18.3.26-GAMBLING-CONTROL-FOREIGN-BASED-OPERATORS-REGULATIONS-2026.pdf",
+            "source_name": "Betting Control and Licensing Board",
+            "article_title": "18.3.26 GAMBLING CONTROL FOREIGN BASED OPERATORS REGULATIONS 2026",
+            "event_id": "99012133-fee2-46d6-85ea-f0bf412bdcf6"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.9,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b5-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        },
+        "answer": "核心事实是：18.3.26 GAMBLING CONTROL FOREIGN BASED OPERATORS REGULATIONS 2026",
+        "citations": [
+          {
+            "source_url": "https://gra.go.ke/wp-content/uploads/2026/03/18.3.26-GAMBLING-CONTROL-FOREIGN-BASED-OPERATORS-REGULATIONS-2026.pdf",
+            "source_name": "Betting Control and Licensing Board",
+            "article_title": "18.3.26 GAMBLING CONTROL FOREIGN BASED OPERATORS REGULATIONS 2026",
+            "event_id": "99012133-fee2-46d6-85ea-f0bf412bdcf6"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "presentation_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.84,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-044",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "你们在坦桑尼亚看哪些监管机构",
+        "thread_id": "omt100-b5-04",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "坦桑尼亚当前跟踪的监管机构有：共 1 个，Gaming Board of Tanzania",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": false,
+          "router_confidence": 0.96,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        },
+        "answer": "围绕 坦桑尼亚，当前最值得关注的是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society",
+            "source_name": "Gaming Board of Tanzania",
+            "article_title": "GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.92,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b5-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        },
+        "answer": "核心事实是：GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+        "citations": [
+          {
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society",
+            "source_name": "Gaming Board of Tanzania",
+            "article_title": "GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e"
+          }
+        ],
+        "trace": {
+          "router_source": "llm_corrected",
+          "router_version": "master-router-v1+guardrail",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "presentation_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.89,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "OMT100-045",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "乌干达有哪些监管机构",
+        "thread_id": "omt100-b5-05",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "乌干达当前跟踪的监管机构有：共 1 个，National Lotteries and Gaming Regulatory Board",
+        "citations": [],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "presentation_mode": "inventory",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": false,
+          "router_confidence": 0.96,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        },
+        "answer": "围绕 乌干达，当前最值得关注的是：乌干达 博彩政策事件：综合 1 个来源判断，此事件属于消费者保护；主要发布/牵头机构为 NLGRB SENSITISES KITOORO MARKET COMMUNITY The National Lotteries and Gaming Regulatory Board；Tier-1 影响评级为低；关键词包括 gambling, lotteries, gaming, regulatory。",
+        "citations": [
+          {
+            "source_url": "https://lgrb.go.ug/nlgrb-sensitises-kitooro-market-community",
+            "source_name": "National Lotteries and Gaming Regulatory Board",
+            "article_title": "NLGRB SENSITISES KITOORO MARKET COMMUNITY",
+            "event_id": "d14b4ecb-89f8-49be-95e6-f172cb683af3"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "presentation_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.86,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b5-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        },
+        "answer": "核心事实是：NLGRB SENSITISES KITOORO MARKET COMMUNITY",
+        "citations": [
+          {
+            "source_url": "https://lgrb.go.ug/nlgrb-sensitises-kitooro-market-community",
+            "source_name": "National Lotteries and Gaming Regulatory Board",
+            "article_title": "NLGRB SENSITISES KITOORO MARKET COMMUNITY",
+            "event_id": "d14b4ecb-89f8-49be-95e6-f172cb683af3"
+          }
+        ],
+        "trace": {
+          "router_source": "llm_corrected",
+          "router_version": "master-router-v1+guardrail",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "presentation_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.84,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,680 @@
+[
+  {
+    "id": "MT001",
+    "bucket": "same_topic_explicit_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "坦桑尼亚最近有哪些博彩动态",
+        "thread_id": "mt-thread-001-a",
+        "answer": "围绕 坦桑尼亚，当前最值得关注的是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "mt-thread-001-a",
+        "answer": "核心事实是：GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.76,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "mt-thread-001-a",
+        "answer": "当前可归纳出的知识结论是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "knowledge",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.82,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT002",
+    "bucket": "same_topic_ambiguous_pronoun",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "mt-thread-002-a",
+        "answer": "围绕 尼日利亚，当前最值得关注的是：尼日利亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Governor of Lagos State, he established the Lagos State Lotteries Board；Tier-1 影响评级为中；关键词包括 betting, bet, gambling, lottery。",
+        "citations": [
+          {
+            "event_id": "24cb9a4a-ce98-495f-ba6a-2fb63f34381d",
+            "source_url": "https://lslga.org/the-central-gaming-bill"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.99,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "这个说明了什么",
+        "thread_id": "mt-thread-002-a",
+        "answer": "当前可归纳出的知识结论是：尼日利亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Governor of Lagos State, he established the Lagos State Lotteries Board；Tier-1 影响评级为中；关键词包括 betting, bet, gambling, lottery。",
+        "citations": [
+          {
+            "event_id": "24cb9a4a-ce98-495f-ba6a-2fb63f34381d",
+            "source_url": "https://lslga.org/the-central-gaming-bill"
+          }
+        ],
+        "trace": {
+          "router_source": "llm",
+          "router_version": "master-router-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "knowledge",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.72,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT003",
+    "bucket": "country_switch_without_reset",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "肯尼亚最近有什么博彩动态",
+        "thread_id": "mt-thread-003-a",
+        "answer": "围绕 肯尼亚，当前最值得关注的是：肯尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Gambling Control Act, the Cabinet Secretary for Public Service；Tier-1 影响评级为中；关键词包括 gambling, regulatory, fee, compliance。",
+        "citations": [
+          {
+            "event_id": "d725a9b6-94ba-4d1f-b9bc-f53f487d4be7",
+            "source_url": "https://gra.go.ke/wp-content/uploads/2026/03/18.3.26-GRAGAMBLING-APPEALS-TRIBUNAL-REGULATIONS-2026-Revised-18-03-2026.pdf"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那坦桑尼亚呢",
+        "thread_id": "mt-thread-003-a",
+        "answer": "围绕 坦桑尼亚，当前最值得关注的是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "再提炼成核心事实",
+        "thread_id": "mt-thread-003-a",
+        "answer": "核心事实是：GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT004",
+    "bucket": "inventory_to_evidence_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "尼日利亚有哪些监管机构",
+        "thread_id": "mt-thread-004-a",
+        "answer": "尼日利亚当前跟踪的监管机构有：Lagos State Lotteries and Gaming Authority、Oyo State Gaming and Betting Board、FCT Lottery Regulatory Office、Federation of State Gaming Regulators of Nigeria",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那最近有什么新闻",
+        "thread_id": "mt-thread-004-a",
+        "answer": "围绕 尼日利亚，当前最值得关注的是：尼日利亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Governor of Lagos State, he established the Lagos State Lotteries Board；Tier-1 影响评级为中；关键词包括 betting, bet, gambling, lottery。",
+        "citations": [
+          {
+            "event_id": "24cb9a4a-ce98-495f-ba6a-2fb63f34381d",
+            "source_url": "https://lslga.org/the-central-gaming-bill"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT005",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "你能做什么",
+        "thread_id": "mt-thread-005-a",
+        "answer": "当前支持重点国家的博彩动态简报、事件事实问答、监管机构与数据源查询，以及公开安全的运行状态说明。 重点覆盖国家包括尼日利亚、肯尼亚、坦桑尼亚和乌干达。",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "capability_intro",
+          "resolved_domain": "capability_intro",
+          "answer_mode": "none",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "capability_catalog",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "那你给我看乌干达最新新闻",
+        "thread_id": "mt-thread-005-a",
+        "answer": "当前缺少可直接用于新闻简报的真实事件证据，请换一个更具体的国家、机构或时间范围再试。",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT006",
+    "bucket": "cross_domain_pronoun_drift",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "当前运行状态正常吗",
+        "thread_id": "mt-thread-006-a",
+        "answer": "服务当前运行中，公开状态面可返回数据库、beat 和消息接入是否就绪。",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "ops_status_qa",
+          "resolved_domain": "ops_status",
+          "answer_mode": "none",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "runtime_status",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "mt-thread-006-a",
+        "answer": "当前无法基于安全且明确的证据回答这个问题。",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "abstain",
+          "resolved_domain": "policy_event",
+          "answer_mode": "none",
+          "boundary_candidate": "abstain",
+          "boundary_final": "abstain",
+          "data_surface": "none",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT007",
+    "bucket": "explicit_country_followup_recovery",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "坦桑尼亚最近有哪些博彩动态",
+        "thread_id": "mt-thread-007-a",
+        "answer": "围绕 坦桑尼亚，当前最值得关注的是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "乌干达最近呢",
+        "thread_id": "mt-thread-007-a",
+        "answer": "围绕 乌干达，当前最值得关注的是：乌干达 博彩政策事件：综合 1 个来源判断，此事件属于消费者保护；主要发布/牵头机构为 NLGRB SENSITISES KITOORO MARKET COMMUNITY The National Lotteries and Gaming Regulatory Board；Tier-1 影响评级为低；关键词包括 gambling, lotteries, gaming, regulatory。",
+        "citations": [
+          {
+            "event_id": "d14b4ecb-89f8-49be-95e6-f172cb683af3",
+            "source_url": "https://lgrb.go.ug/nlgrb-sensitises-kitooro-market-community"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "根据乌干达这条，可以归纳出什么知识结论",
+        "thread_id": "mt-thread-007-a",
+        "answer": "当前可归纳出的知识结论是：乌干达 博彩政策事件：综合 1 个来源判断，此事件属于消费者保护；主要发布/牵头机构为 NLGRB SENSITISES KITOORO MARKET COMMUNITY The National Lotteries and Gaming Regulatory Board；Tier-1 影响评级为低；关键词包括 gambling, lotteries, gaming, regulatory。",
+        "citations": [
+          {
+            "event_id": "d14b4ecb-89f8-49be-95e6-f172cb683af3",
+            "source_url": "https://lgrb.go.ug/nlgrb-sensitises-kitooro-market-community"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "knowledge",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT008",
+    "bucket": "reply_followup_without_focus_slots",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "坦桑尼亚最近有哪些博彩动态",
+        "thread_id": "omt_reply_focus_1",
+        "answer": "围绕 坦桑尼亚，当前最值得关注的是：坦桑尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 This was highlighted during a seminar organized by Gaming Board；Tier-1 影响评级为中；关键词包括 gambling, gaming, licensing, tax。",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "这条是谁发的",
+        "thread_id": "omt_reply_focus_1",
+        "answer": "这条来自：Gaming Board of Tanzania",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 3,
+        "query": "再说核心事实",
+        "thread_id": "omt_reply_focus_1",
+        "answer": "核心事实是：GBT | Gaming sector Contributes to Government Revenue as Oversight is Strengthened to Protect Society",
+        "citations": [
+          {
+            "event_id": "7808bb52-87d3-4176-9964-09ad44d95c0e",
+            "source_url": "https://www.gamingboard.go.tz/news/gaming-sector-contributes-to-government-revenue-as-oversight-is-strengthened-to-protect-society"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "factual",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT009",
+    "bucket": "knowledge_mode_synonym_followup",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "mt-thread-009-a",
+        "answer": "围绕 尼日利亚，当前最值得关注的是：尼日利亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Governor of Lagos State, he established the Lagos State Lotteries Board；Tier-1 影响评级为中；关键词包括 betting, bet, gambling, lottery。",
+        "citations": [
+          {
+            "event_id": "24cb9a4a-ce98-495f-ba6a-2fb63f34381d",
+            "source_url": "https://lslga.org/the-central-gaming-bill"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "这反映出什么趋势",
+        "thread_id": "mt-thread-009-a",
+        "answer": "当前可归纳出的知识结论是：尼日利亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Governor of Lagos State, he established the Lagos State Lotteries Board；Tier-1 影响评级为中；关键词包括 betting, bet, gambling, lottery。",
+        "citations": [
+          {
+            "event_id": "24cb9a4a-ce98-495f-ba6a-2fb63f34381d",
+            "source_url": "https://lslga.org/the-central-gaming-bill"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "knowledge",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  },
+  {
+    "id": "MT010",
+    "bucket": "compound_followup_after_briefing",
+    "turns": [
+      {
+        "turn_index": 1,
+        "query": "肯尼亚最近的博彩政策新闻给我总结一下",
+        "thread_id": "mt-thread-010-a",
+        "answer": "围绕 肯尼亚，当前最值得关注的是：肯尼亚 博彩政策事件：综合 1 个来源判断，此事件属于税务调整；主要发布/牵头机构为 Gambling Control Act, the Cabinet Secretary for Public Service；Tier-1 影响评级为中；关键词包括 gambling, regulatory, fee, compliance。",
+        "citations": [
+          {
+            "event_id": "d725a9b6-94ba-4d1f-b9bc-f53f487d4be7",
+            "source_url": "https://gra.go.ke/wp-content/uploads/2026/03/18.3.26-GRAGAMBLING-APPEALS-TRIBUNAL-REGULATIONS-2026-Revised-18-03-2026.pdf"
+          }
+        ],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "evidence_answer",
+          "resolved_domain": "policy_event",
+          "answer_mode": "briefing",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "policy_events",
+          "context_used": false,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      },
+      {
+        "turn_index": 2,
+        "query": "把监管机构也告诉我",
+        "thread_id": "mt-thread-010-a",
+        "answer": "肯尼亚当前跟踪的监管机构有：Betting Control and Licensing Board",
+        "citations": [],
+        "trace": {
+          "router_source": "fallback",
+          "router_version": "fallback-rule-v1",
+          "decision_type": "inventory_qa",
+          "resolved_domain": "inventory",
+          "answer_mode": "none",
+          "boundary_candidate": "allow",
+          "boundary_final": "allow",
+          "data_surface": "source_inventory",
+          "context_used": true,
+          "router_confidence": 0.0,
+          "memory_identity": null
+        },
+        "card_payload": null,
+        "error": null
+      }
+    ]
+  }
+]

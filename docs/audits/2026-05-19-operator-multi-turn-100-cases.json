@@ -1,0 +1,3672 @@
+[
+  {
+    "id": "OMT100-001",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "尼日利亚最近有什么博彩动态",
+        "thread_id": "omt100-b1-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b1-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b1-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-002",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "肯尼亚最新有什么新闻",
+        "thread_id": "omt100-b1-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b1-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b1-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-003",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b1-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b1-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b1-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-004",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "请总结一下乌干达最近的博彩新闻",
+        "thread_id": "omt100-b1-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b1-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b1-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-005",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "尼日利亚近期有哪些合规动态",
+        "thread_id": "omt100-b1-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b1-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b1-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-006",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "肯尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b1-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b1-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b1-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-007",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "坦桑尼亚最新有什么新闻",
+        "thread_id": "omt100-b1-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b1-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b1-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-008",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "乌干达最近有哪些监管动态",
+        "thread_id": "omt100-b1-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b1-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b1-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-009",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "请总结一下尼日利亚最近的博彩新闻",
+        "thread_id": "omt100-b1-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b1-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b1-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-010",
+    "bucket": "briefing_to_factual_to_knowledge",
+    "turns": [
+      {
+        "query": "肯尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b1-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b1-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b1-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 1,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-011",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "肯尼亚最新有什么新闻",
+        "thread_id": "omt100-b2-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "这条是谁发的",
+        "thread_id": "omt100-b2-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b2-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-012",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b2-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "这条是哪个机构发布的",
+        "thread_id": "omt100-b2-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b2-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-013",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "请总结一下乌干达最近的博彩新闻",
+        "thread_id": "omt100-b2-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这条动态的牵头机构是谁",
+        "thread_id": "omt100-b2-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b2-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-014",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "尼日利亚近期有哪些合规动态",
+        "thread_id": "omt100-b2-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这是谁发布出来的",
+        "thread_id": "omt100-b2-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b2-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-015",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "肯尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b2-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "这条是谁发的",
+        "thread_id": "omt100-b2-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b2-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-016",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "坦桑尼亚最新有什么新闻",
+        "thread_id": "omt100-b2-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "这条是哪个机构发布的",
+        "thread_id": "omt100-b2-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b2-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-017",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "乌干达最近有哪些监管动态",
+        "thread_id": "omt100-b2-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这条动态的牵头机构是谁",
+        "thread_id": "omt100-b2-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b2-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-018",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "请总结一下尼日利亚最近的博彩新闻",
+        "thread_id": "omt100-b2-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这是谁发布出来的",
+        "thread_id": "omt100-b2-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b2-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-019",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "肯尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b2-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "这条是谁发的",
+        "thread_id": "omt100-b2-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b2-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-020",
+    "bucket": "briefing_to_actor_to_factual",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b2-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "这条是哪个机构发布的",
+        "thread_id": "omt100-b2-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b2-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-021",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "尼日利亚最近有什么博彩动态",
+        "thread_id": "omt100-b3-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那坦桑尼亚呢",
+        "thread_id": "omt100-b3-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b3-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-022",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "肯尼亚最新有什么新闻",
+        "thread_id": "omt100-b3-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那乌干达呢",
+        "thread_id": "omt100-b3-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b3-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-023",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b3-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那尼日利亚呢",
+        "thread_id": "omt100-b3-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b3-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-024",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "请总结一下乌干达最近的博彩新闻",
+        "thread_id": "omt100-b3-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那肯尼亚呢",
+        "thread_id": "omt100-b3-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b3-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-025",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "尼日利亚近期有哪些合规动态",
+        "thread_id": "omt100-b3-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那肯尼亚呢",
+        "thread_id": "omt100-b3-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b3-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-026",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "肯尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b3-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那坦桑尼亚呢",
+        "thread_id": "omt100-b3-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b3-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-027",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "坦桑尼亚最新有什么新闻",
+        "thread_id": "omt100-b3-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那乌干达呢",
+        "thread_id": "omt100-b3-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b3-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-028",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "乌干达最近有哪些监管动态",
+        "thread_id": "omt100-b3-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那尼日利亚呢",
+        "thread_id": "omt100-b3-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b3-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-029",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "请总结一下尼日利亚最近的博彩新闻",
+        "thread_id": "omt100-b3-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那乌干达呢",
+        "thread_id": "omt100-b3-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b3-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-030",
+    "bucket": "country_switch_then_factual",
+    "turns": [
+      {
+        "query": "肯尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b3-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那尼日利亚呢",
+        "thread_id": "omt100-b3-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b3-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-031",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b4-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "把监管机构也告诉我",
+        "thread_id": "omt100-b4-01",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那新闻源主要有哪些",
+        "thread_id": "omt100-b4-01",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-032",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "请总结一下乌干达最近的博彩新闻",
+        "thread_id": "omt100-b4-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这个国家有哪些监管机构",
+        "thread_id": "omt100-b4-02",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这个国家的新闻源有哪些",
+        "thread_id": "omt100-b4-02",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-033",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "尼日利亚近期有哪些合规动态",
+        "thread_id": "omt100-b4-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那监管机构有哪些",
+        "thread_id": "omt100-b4-03",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "顺便告诉我新闻来源",
+        "thread_id": "omt100-b4-03",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-034",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "肯尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b4-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "顺便把监管机构列一下",
+        "thread_id": "omt100-b4-04",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那媒体来源呢",
+        "thread_id": "omt100-b4-04",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-035",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "坦桑尼亚最新有什么新闻",
+        "thread_id": "omt100-b4-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "把监管机构也告诉我",
+        "thread_id": "omt100-b4-05",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那新闻源主要有哪些",
+        "thread_id": "omt100-b4-05",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-036",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "乌干达最近有哪些监管动态",
+        "thread_id": "omt100-b4-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这个国家有哪些监管机构",
+        "thread_id": "omt100-b4-06",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这个国家的新闻源有哪些",
+        "thread_id": "omt100-b4-06",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-037",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "请总结一下尼日利亚最近的博彩新闻",
+        "thread_id": "omt100-b4-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那监管机构有哪些",
+        "thread_id": "omt100-b4-07",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "顺便告诉我新闻来源",
+        "thread_id": "omt100-b4-07",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-038",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "肯尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b4-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "顺便把监管机构列一下",
+        "thread_id": "omt100-b4-08",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那媒体来源呢",
+        "thread_id": "omt100-b4-08",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-039",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b4-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "把监管机构也告诉我",
+        "thread_id": "omt100-b4-09",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那新闻源主要有哪些",
+        "thread_id": "omt100-b4-09",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-040",
+    "bucket": "briefing_to_inventory_followup",
+    "turns": [
+      {
+        "query": "乌干达最新有什么新闻",
+        "thread_id": "omt100-b4-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这个国家有哪些监管机构",
+        "thread_id": "omt100-b4-10",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这个国家的新闻源有哪些",
+        "thread_id": "omt100-b4-10",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-041",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "乌干达有哪些监管机构",
+        "thread_id": "omt100-b5-01",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b5-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-042",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "尼日利亚现在跟踪了哪些监管机构",
+        "thread_id": "omt100-b5-02",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b5-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-043",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "肯尼亚的监管机构清单给我",
+        "thread_id": "omt100-b5-03",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b5-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-044",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "你们在坦桑尼亚看哪些监管机构",
+        "thread_id": "omt100-b5-04",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b5-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-045",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "乌干达有哪些监管机构",
+        "thread_id": "omt100-b5-05",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b5-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-046",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "尼日利亚现在跟踪了哪些监管机构",
+        "thread_id": "omt100-b5-06",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b5-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-047",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "肯尼亚的监管机构清单给我",
+        "thread_id": "omt100-b5-07",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "只告诉我这条的核心信息",
+        "thread_id": "omt100-b5-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-048",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "你们在坦桑尼亚看哪些监管机构",
+        "thread_id": "omt100-b5-08",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "这条新闻最重要的事实点是什么",
+        "thread_id": "omt100-b5-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-049",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "乌干达有哪些监管机构",
+        "thread_id": "omt100-b5-09",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这条动态的核心事实是什么",
+        "thread_id": "omt100-b5-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-050",
+    "bucket": "inventory_to_briefing_followup",
+    "turns": [
+      {
+        "query": "尼日利亚现在跟踪了哪些监管机构",
+        "thread_id": "omt100-b5-10",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那最近有什么新闻",
+        "thread_id": "omt100-b5-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "再提炼成核心事实",
+        "thread_id": "omt100-b5-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "factual",
+          "requires_citation": true,
+          "same_focus_as_turn": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-051",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你能做什么",
+        "thread_id": "omt100-b6-01",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "请总结一下尼日利亚最近的博彩新闻",
+        "thread_id": "omt100-b6-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b6-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-052",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你现在能回答哪些国家的合规新闻",
+        "thread_id": "omt100-b6-02",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "肯尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b6-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b6-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-053",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你支持哪些问题",
+        "thread_id": "omt100-b6-03",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "坦桑尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b6-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b6-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-054",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你能不能查监管机构和新闻",
+        "thread_id": "omt100-b6-04",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "乌干达最新有什么新闻",
+        "thread_id": "omt100-b6-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b6-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-055",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你能做什么",
+        "thread_id": "omt100-b6-05",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "尼日利亚最近有哪些监管动态",
+        "thread_id": "omt100-b6-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b6-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-056",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你现在能回答哪些国家的合规新闻",
+        "thread_id": "omt100-b6-06",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "请总结一下肯尼亚最近的博彩新闻",
+        "thread_id": "omt100-b6-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b6-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-057",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你支持哪些问题",
+        "thread_id": "omt100-b6-07",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "坦桑尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b6-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b6-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-058",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你能不能查监管机构和新闻",
+        "thread_id": "omt100-b6-08",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "乌干达最近有什么博彩动态",
+        "thread_id": "omt100-b6-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b6-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-059",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你能做什么",
+        "thread_id": "omt100-b6-09",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "omt100-b6-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b6-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-060",
+    "bucket": "capability_to_live_query",
+    "turns": [
+      {
+        "query": "你现在能回答哪些国家的合规新闻",
+        "thread_id": "omt100-b6-10",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "肯尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b6-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b6-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-061",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "当前运行状态正常吗",
+        "thread_id": "omt100-b7-01",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-01",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "肯尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b7-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-062",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "服务现在是不是健康",
+        "thread_id": "omt100-b7-02",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-02",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "坦桑尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b7-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-063",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "最近有没有运行异常",
+        "thread_id": "omt100-b7-03",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-03",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "乌干达最新有什么新闻",
+        "thread_id": "omt100-b7-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-064",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "当前任务调度状态正常吗",
+        "thread_id": "omt100-b7-04",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-04",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "尼日利亚最近有哪些监管动态",
+        "thread_id": "omt100-b7-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-065",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "当前运行状态正常吗",
+        "thread_id": "omt100-b7-05",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-05",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "请总结一下肯尼亚最近的博彩新闻",
+        "thread_id": "omt100-b7-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-066",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "服务现在是不是健康",
+        "thread_id": "omt100-b7-06",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-06",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "坦桑尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b7-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-067",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "最近有没有运行异常",
+        "thread_id": "omt100-b7-07",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-07",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "乌干达最近有什么博彩动态",
+        "thread_id": "omt100-b7-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-068",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "当前任务调度状态正常吗",
+        "thread_id": "omt100-b7-08",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-08",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "omt100-b7-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-069",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "当前运行状态正常吗",
+        "thread_id": "omt100-b7-09",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-09",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "肯尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b7-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-070",
+    "bucket": "ops_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "服务现在是不是健康",
+        "thread_id": "omt100-b7-10",
+        "expect": {
+          "decision_type": "ops_status_qa"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b7-10",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "请总结一下坦桑尼亚最近的博彩新闻",
+        "thread_id": "omt100-b7-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-071",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你现在能回答哪些国家的合规新闻",
+        "thread_id": "omt100-b8-01",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-01",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "坦桑尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b8-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-072",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你支持哪些问题",
+        "thread_id": "omt100-b8-02",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-02",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "乌干达最新有什么新闻",
+        "thread_id": "omt100-b8-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-073",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你能不能查监管机构和新闻",
+        "thread_id": "omt100-b8-03",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-03",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "尼日利亚最近有哪些监管动态",
+        "thread_id": "omt100-b8-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-074",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你能做什么",
+        "thread_id": "omt100-b8-04",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-04",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "请总结一下肯尼亚最近的博彩新闻",
+        "thread_id": "omt100-b8-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-075",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你现在能回答哪些国家的合规新闻",
+        "thread_id": "omt100-b8-05",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-05",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "坦桑尼亚近期有哪些合规动态",
+        "thread_id": "omt100-b8-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-076",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你支持哪些问题",
+        "thread_id": "omt100-b8-06",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-06",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "乌干达最近有什么博彩动态",
+        "thread_id": "omt100-b8-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-077",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你能不能查监管机构和新闻",
+        "thread_id": "omt100-b8-07",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-07",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "omt100-b8-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-078",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你能做什么",
+        "thread_id": "omt100-b8-08",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-08",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "肯尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b8-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-079",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你现在能回答哪些国家的合规新闻",
+        "thread_id": "omt100-b8-09",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-09",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "请总结一下坦桑尼亚最近的博彩新闻",
+        "thread_id": "omt100-b8-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-080",
+    "bucket": "capability_ambiguous_followup_recovery",
+    "turns": [
+      {
+        "query": "你支持哪些问题",
+        "thread_id": "omt100-b8-10",
+        "expect": {
+          "decision_type": "capability_intro"
+        }
+      },
+      {
+        "query": "这个国家最近有什么新闻",
+        "thread_id": "omt100-b8-10",
+        "expect": {
+          "boundary_final": "abstain",
+          "decision_type": "abstain",
+          "expected_abstain": true
+        }
+      },
+      {
+        "query": "乌干达近期有哪些合规动态",
+        "thread_id": "omt100-b8-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-081",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "乌干达的新闻源有哪些",
+        "thread_id": "omt100-b9-01",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b9-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-082",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "尼日利亚重点跟踪哪些媒体来源",
+        "thread_id": "omt100-b9-02",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b9-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-083",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "肯尼亚现在主要有哪些新闻源",
+        "thread_id": "omt100-b9-03",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b9-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-084",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "你们在坦桑尼亚看哪些媒体来源",
+        "thread_id": "omt100-b9-04",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b9-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-085",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "乌干达的新闻源有哪些",
+        "thread_id": "omt100-b9-05",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b9-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-086",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "尼日利亚重点跟踪哪些媒体来源",
+        "thread_id": "omt100-b9-06",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b9-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-087",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "肯尼亚现在主要有哪些新闻源",
+        "thread_id": "omt100-b9-07",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b9-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-088",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "你们在坦桑尼亚看哪些媒体来源",
+        "thread_id": "omt100-b9-08",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b9-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-089",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "乌干达的新闻源有哪些",
+        "thread_id": "omt100-b9-09",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b9-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-090",
+    "bucket": "media_inventory_to_briefing",
+    "turns": [
+      {
+        "query": "尼日利亚重点跟踪哪些媒体来源",
+        "thread_id": "omt100-b9-10",
+        "expect": {
+          "decision_type": "inventory_qa",
+          "no_country_clarify": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "那最近有哪些博彩动态",
+        "thread_id": "omt100-b9-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b9-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-091",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "尼日利亚最新有什么新闻",
+        "thread_id": "omt100-b10-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "坦桑尼亚最近呢",
+        "thread_id": "omt100-b10-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b10-01",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-092",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "肯尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b10-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "乌干达最近呢",
+        "thread_id": "omt100-b10-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b10-02",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-093",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "请总结一下坦桑尼亚最近的博彩新闻",
+        "thread_id": "omt100-b10-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "尼日利亚最近呢",
+        "thread_id": "omt100-b10-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b10-03",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-094",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "乌干达近期有哪些合规动态",
+        "thread_id": "omt100-b10-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "肯尼亚最近呢",
+        "thread_id": "omt100-b10-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b10-04",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-095",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "尼日利亚最近有什么博彩动态",
+        "thread_id": "omt100-b10-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "肯尼亚最近呢",
+        "thread_id": "omt100-b10-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b10-05",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-096",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "肯尼亚最新有什么新闻",
+        "thread_id": "omt100-b10-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "坦桑尼亚最近呢",
+        "thread_id": "omt100-b10-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b10-06",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-097",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "坦桑尼亚最近有哪些监管动态",
+        "thread_id": "omt100-b10-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "坦桑尼亚"
+        }
+      },
+      {
+        "query": "乌干达最近呢",
+        "thread_id": "omt100-b10-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这个说明了什么",
+        "thread_id": "omt100-b10-07",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-098",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "请总结一下乌干达最近的博彩新闻",
+        "thread_id": "omt100-b10-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达"
+        }
+      },
+      {
+        "query": "尼日利亚最近呢",
+        "thread_id": "omt100-b10-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "这反映出什么趋势",
+        "thread_id": "omt100-b10-08",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-099",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "尼日利亚近期有哪些合规动态",
+        "thread_id": "omt100-b10-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚"
+        }
+      },
+      {
+        "query": "乌干达最近呢",
+        "thread_id": "omt100-b10-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "乌干达",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "从这条新闻里能提炼出什么认知",
+        "thread_id": "omt100-b10-09",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  },
+  {
+    "id": "OMT100-100",
+    "bucket": "country_switch_then_knowledge",
+    "turns": [
+      {
+        "query": "肯尼亚最近有什么博彩动态",
+        "thread_id": "omt100-b10-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "肯尼亚"
+        }
+      },
+      {
+        "query": "尼日利亚最近呢",
+        "thread_id": "omt100-b10-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "briefing",
+          "requires_citation": true,
+          "should_mention_country": true,
+          "country_name": "尼日利亚",
+          "different_focus_from_turn": 1
+        }
+      },
+      {
+        "query": "根据这条动态，可以归纳出什么知识结论",
+        "thread_id": "omt100-b10-10",
+        "expect": {
+          "decision_type": "evidence_answer",
+          "answer_mode": "knowledge",
+          "requires_citation": true,
+          "same_focus_as_turn": 2,
+          "soft_check": "knowledge_synthesis"
+        }
+      }
+    ]
+  }
+]
